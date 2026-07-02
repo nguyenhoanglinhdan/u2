@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuyển đổi bài tập Tiếng Anh</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #000;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0 10px;
+        }
+        
+        /* Khung quảng cáo */
+        .advertisement-box {
+            border: 1px solid #000;
+            padding: 15px;
+            text-align: justify;
+            margin-bottom: 30px;
+        }
+        
+        .adv-title {
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1em;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+        
+        .adv-subtitle {
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* Phần câu hỏi */
+        .question-section {
+            margin-bottom: 20px;
+        }
+
+        .question-title {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        /* Bố cục các lựa chọn A, B, C, D trên một hàng */
+        .options-group {
+            display: flex;
+            justify-content: space-between;
+            max-width: 600px;
+            margin-bottom: 8px;
+        }
+
+        .option {
+            flex: 1;
+        }
+
+        /* Highlight đáp án đúng màu xanh cyan */
+        .highlight-correct {
+            background-color: #00ffff;
+            padding: 0 4px;
+            font-weight: bold;
+        }
+
+        /* Khung giải thích màu vàng nhạt */
+        .explanation-box {
+            background-color: #ffffe0;
+            padding: 8px 12px;
+            border-left: 3px solid #f0e68c;
+            margin-top: 5px;
+        }
+        
+        .explanation-box p {
+            margin: 4px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Đoạn văn quảng cáo -->
+    <div class="advertisement-box">
+        <div class="adv-title">ADVERTISEMENT</div>
+        <div class="adv-subtitle">Make your next event unforgettable.</div>
+        <p style="margin: 0;">
+            Looking for a caterer for your special event? Search no more! David's Catering can help with any 
+            type of social function, from small, personal parties to huge, formal events. David's serves high-quality, 
+            delectable food for <strong>(10)____________</strong> every occasion. Our full-service catering includes beverages 
+            as well as table, linen, dish, and silverware rentals. Our crew will do all possible to ensure the 
+            <strong>(11)____________</strong> of your special event, including delivering everything you need, setting it up, and 
+            then removing it. To acquire a cost estimate, fill <strong>(12)____________</strong> the Catering Request Form on our 
+            website, www.Davidscatering.com. Menu tastings are available upon request.
+        </p>
+    </div>
+
+    <!-- Câu hỏi 10 -->
+    <div class="question-section">
+        <div class="question-title">Question 10:</div>
+        <div class="options-group">
+            <div class="option"><span class="highlight-correct">A. Ø</span></div>
+            <div class="option">B. an</div>
+            <div class="option">C. a</div>
+            <div class="option">D. the</div>
+        </div>
+        <div class="explanation-box">
+            <p><strong>Đáp án:</strong> A</p>
+            <p>Không có mạo từ theo sau</p>
+        </div>
+    </div>
+
+    <!-- Câu hỏi 11 -->
+    <div class="question-section">
+        <div class="question-title">Question 11:</div>
+        <div class="options-group">
+            <div class="option">A. successfully</div>
+            <div class="option">B. success</div>
+            <div class="option">C. succeed</div>
+            <div class="option">D. successful</div>
+        </div>
+        <div class="explanation-box">
+            <p><strong>đáp án:</strong> B</p>
+            <p>the + N</p>
+        </div>
+    </div>
+
+    <!-- Câu hỏi 12 -->
+    <div class="question-section">
+        <div class="question-title">Question 12:</div>
+        <div class="options-group">
+            <div class="option">A. to</div>
+            <div class="option">B. on</div>
+            <div class="option">C. for</div>
+            <div class="option"><span class="highlight-correct">D. out</span></div>
+        </div>
+        <div class="explanation-box">
+            <p><strong>Đáp án:</strong> D => fill out: điền vào</p>
+        </div>
+    </div>
+
+</body>
+</html>
